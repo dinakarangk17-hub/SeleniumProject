@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TestExecution]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="DemoTest(failed)">
+    <classes>
+      <class name="NewPackageTest.TestAnnotations">
+        <methods>
+          <include name="CloseDriver"/>
+          <include name="LoginApp"/>
+          <include name="ChromeLaunchURL"/>
+          <include name="ValidatePage"/>
+        </methods>
+      </class> <!-- NewPackageTest.TestAnnotations -->
+    </classes>
+  </test> <!-- DemoTest(failed) -->
+</suite> <!-- Failed suite [TestExecution] -->
